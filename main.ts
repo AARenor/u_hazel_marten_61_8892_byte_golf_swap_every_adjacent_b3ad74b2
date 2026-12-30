@@ -1,2 +1,2 @@
-import fs from 'fs';
-for (const id of fs.readdirSync('/input')) fs.writeFileSync('/output/' + id.slice(0, -2) + 'out', fs.readFileSync('/input/' + id, 'utf8').replace(/([^\n])([^\n])/gu, '$2$1'));
+import disk from 'fs';
+for (const test of disk.readdirSync('/input')) disk.writeFileSync('/output/' + test.slice(0, -2) + 'out', disk.readFileSync('/input/' + test, 'utf8').replace(/([^\n])([^\n])/gu, '$2$1'));
